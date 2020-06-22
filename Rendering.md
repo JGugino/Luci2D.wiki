@@ -22,11 +22,11 @@ The `ShapeRender` is instantiated within the `Renderer` class, and can only be u
 
 |Method | Description     | Return |
 |:---   |:---:            | :---: |
-|[`drawFilledRect()`](#draw-filled-rect)| Renderers a filled rectangle to the `Canvas` based on arguments| `void` |
-|[`drawFilledRoundedRect()`](#draw-filled-rounded-rect)| Renderers a filled rectangle with rounded corners to the `Canvas` based on arguments| `void` |
-|[`drawFilledCircle()`](#draw-filled-circle)| Renderers a filled cricle to the `Canvas` based on arguments| `void` |
+|[`drawFilledRect()`](#drawfilledrect)| Renderers a filled rectangle to the `Canvas` based on arguments| `void` |
+|[`drawFilledRoundedRect()`](#drawfilledroundedrect)| Renderers a filled rectangle with rounded corners to the `Canvas` based on arguments| `void` |
+|[`drawFilledCircle()`](#drawfilledcirlce)| Renderers a filled cricle to the `Canvas` based on arguments| `void` |
 
-#### `drawFilledRect()` {#draw-filled-rect}
+#### `drawFilledRect()`
 
 |Method | Arguments     |
 |:---   |:---:            |
@@ -34,7 +34,7 @@ The `ShapeRender` is instantiated within the `Renderer` class, and can only be u
 |`drawFilledRect(float, float, int, int, Color)`| (x, y, width, height, shapeColor)|
 |`drawFilledRect(float, float, int, int, Color, Color)`| (x, y, width, height, shapeColor, borderColor) |
 
-#### `drawFilledRoundedRect()` {#draw-filled-rounded-rect}
+#### `drawFilledRoundedRect()`
 
 |Method | Arguments     |
 |:---   |:---:            |
@@ -42,7 +42,7 @@ The `ShapeRender` is instantiated within the `Renderer` class, and can only be u
 |`drawFilledRoundedRect(float, float, int, int, int, int, Color)`| (x, y, width, height, arcWidth, arcHeight, shapeColor)|
 |`drawFilledRoundedRect(float, float, int, int, int, int, Color, Color)`| (x, y, width, height, arcWidth, arcHeight, shapeColor, borderColor) |
 
-#### `drawFilledCirlce()` {#draw-filled-circle}
+#### `drawFilledCirlce()`
 
 |Method | Arguments     |
 |:---   |:---:            |
@@ -58,24 +58,24 @@ Like the `ShapeRenderer`, the `ImageRenderer` is also instantiated within the `R
 
 |Method | Description     | Return |
 |:---   |:---:            | :---:  |
-|[`drawImage()`](#draw-image)| Renderers a BufferedImage to the `Canvas` based on arguments.| `void`|
-|[`getImageFromPath()`](#get-image-path)| Returns the `BufferedImage` found at the specified location.| `BufferedImage`|
-|[`generateSpriteSheet()`](#generate-sprite-sheet)| Generates a `SpriteSheet` object based on defined arguments then adds it to a `HashMap<String, SpriteSheet>` called `generatedSpriteSheets`| `SpriteSheet`|
+|[`drawImage()`](#drawimage)| Renderers a BufferedImage to the `Canvas` based on arguments.| `void`|
+|[`getImageFromPath()`](#getimagefrompath)| Returns the `BufferedImage` found at the specified location.| `BufferedImage`|
+|[`generateSpriteSheet()`](#generatespritesheet)| Generates a `SpriteSheet` object based on defined arguments then adds it to a `HashMap<String, SpriteSheet>` called `generatedSpriteSheets`| `SpriteSheet`|
 
-#### `drawImage()` {#draw-image}
+#### `drawImage()`
 
 |Method | Arguments     |
 |:---   |:---:            |
 |`drawImage(BufferedImage, float, float)`| (image, x, y) |
 |`drawImage(BufferedImage, float, float, int, int)`| (image, x, y, width, height)|
 
-#### `getImageFromPath()` {#get-image-path}
+#### `getImageFromPath()`
 
 |Method | Arguments     |
 |:---   |:---:            |
 |`getImageFromPath(String)`| (path) |
 
-#### `generateSpriteSheet()` {#generate-sprite-sheet}
+#### `generateSpriteSheet()`
 
 |Method | Arguments     |
 |:---   |:---:            |
@@ -93,10 +93,10 @@ Like the `ShapeRenderer` and `ImageRenderer`, the `FontRenderer` is also instant
 
 |Method | Description     | Return |
 |:---   |:---:            | :---:  |
-|[`drawString()`](#draw-string)| Renderers a String to the `Canvas` based on arguments.| `void`|
-|[`updateFont()`](#update-font)| Sets the current `Font` that is being used.| `void`|
+|[`drawString()`](#drawstring)| Renderers a String to the `Canvas` based on arguments.| `void`|
+|[`updateFont()`](#updatefont)| Sets the current `Font` that is being used.| `void`|
 
-#### `drawString()` {#draw-string}
+#### `drawString()`
 
 |Method | Arguments     |
 |:---   |:---:            |
@@ -104,7 +104,7 @@ Like the `ShapeRenderer` and `ImageRenderer`, the `FontRenderer` is also instant
 |`drawString(String, float, float, Color)`| (content, x, y, fontColor)|
 |`drawString(String, float, float, Color, Font)`| (content, x, y, fontColor, font)|
 
-#### `updateFont()` {#update-font}
+#### `updateFont()`
 
 |Method | Arguments     |
 |:---   |:---:            |
