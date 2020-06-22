@@ -3,6 +3,7 @@
 - [**Setting up your project**](https://github.com/JGugino/Luci2D/wiki/Project-Setup)
   - [Eclipse Setup](https://github.com/JGugino/Luci2D/wiki/Project-Setup#eclipse-setup)
   - [Basic Game Setup](https://github.com/JGugino/Luci2D/wiki/Project-Setup#basic-game-setup)
+- [**GameManager**](https://github.com/JGugino/Luci2D/wiki/GameManager)
 - [**Rendering**](https://github.com/JGugino/Luci2D/wiki/Rendering)
 - [**State Management**](https://github.com/JGugino/Luci2D/wiki/State-Management)
 - [**Getting Input**](https://github.com/JGugino/Luci2D/wiki/Getting-Input)
