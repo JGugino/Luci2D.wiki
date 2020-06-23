@@ -108,4 +108,4 @@ Like the `ShapeRenderer` and `ImageRenderer`, the `FontRenderer` is also instant
 
 |Method | Arguments     |
 |:---   |:---:            |
-|`generateSpriteSheet(Font)`| (font) |
+|`updateFont(Font)`| (font) |
