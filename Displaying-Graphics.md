@@ -1,6 +1,6 @@
 # **Displaying Graphics**
 
-Rendering graphics in Luci2D is done using the Java AWT Canvas and the built AWT Graphics2D object. However Luci2D does provide customized methods of the built Graphics2D methods to make rendering shapes, changing colors, changing fonts, etc simpler.
+Rendering graphics in Luci2D is done using the Java AWT Canvas and the built AWT Graphics2D object. However, Luci2D does provide customized methods of the built Graphics2D methods to make rendering shapes, changing colors, changing fonts, etc simpler.
 
 ### Table of Contents
   - [Renderer](#renderer)
@@ -12,13 +12,13 @@ Rendering graphics in Luci2D is done using the Java AWT Canvas and the built AWT
 
 ## Renderer
 
-The `Renderer` class is the heart of all the rendering that happen inside of Luci2D, the `Renderer` also has some useful objects to make rendering a smoother experience. You can also access the built in AWT Graphics object from here by calling the `getGraphics()` method.
+The `Renderer` class is the heart of all the rendering that happens inside of Luci2D, the `Renderer` also has some useful objects to make rendering a smoother experience. You can also access the built-in AWT Graphics object from here by calling the `getGraphics()` method.
 
 ---
 
 ## ShapeRenderer
 
-The `ShapeRender` is instantiated within the `Renderer` class, and can only be used through a reference of the `Renderer` class which is included inside the `render(GameManager _gm, Renderer _r)`, and `start(GameManager _gm, Renderer _r)` methods that get implemented with every instance of `Game`, `GameState`, `GameObject` classes. However if you need access to it outside of one those methods you can gain access to the instance of it from the GameManager.
+The `ShapeRender` is instantiated within the `Renderer` class, and can only be used through a reference of the `Renderer` class which is included inside the `render(GameManager _gm, Renderer _r)`, and `start(GameManager _gm, Renderer _r)` methods that get implemented with every instance of `Game`, `GameState`, `GameObject` classes. However, if you need access to it outside of one those methods you can gain access to the instance of it from the GameManager aswell.
 
 |Method | Description     | Return |
 |:---   |:---:            | :---: |
