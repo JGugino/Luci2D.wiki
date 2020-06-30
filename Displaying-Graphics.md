@@ -59,7 +59,7 @@ Like the `ShapeRenderer`, the `ImageRenderer` is also instantiated within the `R
 |Method | Description     | Return |
 |:---   |:---:            | :---:  |
 |[`drawImage()`](#drawimage)| Renderers a BufferedImage to the `Canvas` based on arguments.| `void`|
-|[`getImageFromPath()`](#getimagefrompath)| Returns the `BufferedImage` found at the specified location.| `BufferedImage`|
+|[`getImageFromPath()`](#getimagefrompath)| Returns the `BufferedImage` found at the specified location. (Note: Don't call this method inside the `update()` or `render()` methods, images should be loaded once inside the `start()` method)| `BufferedImage`|
 |[`generateSpriteSheet()`](#generatespritesheet)| Generates a `SpriteSheet` object based on defined arguments then adds it to a `HashMap<String, SpriteSheet>` called `generatedSpriteSheets`| `SpriteSheet`|
 
 #### `drawImage()`
