@@ -84,50 +84,5 @@ To begin start by opening the Eclipse IDE, once started click 'File, New -> Java
         _gm.showDebugInformation = false;
     }
   ```
----
-
-## Working with the StateManager
-- Now that you have the base for your game created we can use the `StateManager` to give us the ability to setup multiple different states and seamlessly switch between them.
   
-1. To get started using the `StateManager` first new need to create a new class for our state. This can be done the same way as when creating the main game class, however, this class does not need the `main` method, unlike the game class. Once you have created the class make sure the class extends `GameState` and implement all the required methods. Inheriting from GameState also requires you to create a constructor for the state with an argument for the state's ID.
-   ```java
-    package com.gugino.demo.states;
-
-    public class DemoState extends GameState{
-
-        public DemoState(int _stateID){
-            super(_stateID);
-        }
-
-        @Override
-	    public void start(GameManager _gm, Renderer _r) {
-		
-	    }
-
-	    @Override
-	    public void update(GameManager _gm, double _delta) {
-        
-	    }
-	
-	    @Override
-	    public void render(GameManager _gm, Renderer _r) {
-		
-	    }
-    }
-   ```
-2. After the class for the `GameState` is created you must add it to the StateManager, this is done by calling the `addState(int _stateID, GameState _state)` method within the StateManager which takes in the ID for the `GameState` as well as the `GameState` to add.
-   - **Note: States should be added within the `start()` method of the main game class. Also to set the active `GameState` call the `setActiveState(int _stateID)` within the `StateManager` class which takes in the ID of the `GameState` you want to switch to.**
-        ```java
-        public class DemoGame extends Game{
-            public void start(GameManger _gm, Renderer _r){
-            
-                //Adds state to StateManager
-                //addState(int _stateID, GameState _state);
-                _gm.stateManager.addState(0, new DemoState(0));
-
-                //Sets the active GameState
-                _gm.stateManager.setActiveState(0);
-            }
-        }
-        ``` 
 [Goto Top](#setting-up-your-project)
